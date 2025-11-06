@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">lab6_IOT</string>
+
+    <!-- Facebook App ID -->
+    <string name="facebook_app_id">AQUI_VA_TU_FACEBOOK_APP_ID</string>
+    <string name="fb_login_protocol_scheme">fbAQUI_VA_TU_FACEBOOK_APP_ID</string>
+    <string name="facebook_client_token">AQUI_VA_TU_CLIENT_TOKEN</string>
+
+    <!-- Google Web Client ID (placeholder) -->
+    <string name="default_web_client_id">AQUI_VA_TU_DEFAULT_WEB_CLIENT_ID</string>
 </resources>
