@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "341623038037",
+    "project_id": "lab6-iot20252",
+    "storage_bucket": "lab6-iot20252.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341623038037:android:f8c3025400a3bd9e2974dc",
+        "android_client_info": {
+          "package_name": "com.example.lab6_iot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2bUxUitgO6-StTyxZuTZJAVzOgBPFYwk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
